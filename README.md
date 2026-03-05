@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # mvp_project_datagroup
 
 A new Flutter project.
@@ -14,3 +15,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# mvpProject
+>>>>>>> 680d7c9eb0ef05f53e6946725b2034dcad22413f
